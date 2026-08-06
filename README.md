@@ -45,6 +45,12 @@ Stores individual services/items belonging to each invoice.
 
 ---
 
+## Entity Relationship Diagram
+
+The following diagram represents the database schema and relationships between the tables.
+
+![ER Diagram](screenshots/EER%20diagram.png)
+
 ## SQL Concepts Covered
 
 ### Data Definition Language (DDL)
